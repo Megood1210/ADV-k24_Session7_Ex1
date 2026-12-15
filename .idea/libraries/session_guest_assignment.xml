@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="session_guest_assignment">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/session_guest_assignment.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
